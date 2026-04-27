@@ -1,0 +1,100 @@
+[
+  {
+    "courseId": "hci-year4",
+    "subjectTitle": "Human-Computer Interaction",
+    "weekNumber": 1,
+    "fileName": "intro.pdf",
+    "subjectCode": "HCI",
+    "subjectId": "cs-hci",
+    "studyYear": 4,
+    "title": "Lecture 1: Intro to HCI",
+    "contentType": "Lecture",
+    "fileUrl": "/uploads/1775320777721-563be63e-intro.pdf",
+    "mimeType": "application/pdf",
+    "questions": [],
+    "_id": "4505a2307686451e8824f052",
+    "createdAt": "2026-04-04T16:39:37.724Z"
+  },
+  {
+    "title": "sssssssss",
+    "studyYear": 4,
+    "subjectId": "hci",
+    "subjectCode": "CS401",
+    "subjectTitle": "Human-Computer Interaction",
+    "courseId": "hci",
+    "weekNumber": 1,
+    "contentType": "Lecture",
+    "fileName": "CBW-8130.pdf",
+    "fileUrl": "/uploads/1775321533442-c56805f3-CBW-8130.pdf",
+    "mimeType": "application/pdf",
+    "questions": [],
+    "_id": "9c4322dd79be41f0a5bc0b2e",
+    "createdAt": "2026-04-04T16:52:13.445Z"
+  },
+  {
+    "title": "Quiz 1",
+    "studyYear": 4,
+    "subjectId": "hci",
+    "subjectCode": "CS401",
+    "subjectTitle": "Human-Computer Interaction",
+    "courseId": "hci",
+    "weekNumber": 1,
+    "contentType": "Quiz",
+    "durationMinutes": 1,
+    "questions": [
+      {
+        "questionText": "Select A",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ],
+    "_id": "1dfecaf317cc4f6fbc5b52d9",
+    "createdAt": "2026-04-04T16:53:10.334Z"
+  },
+  {
+    "title": "Quiz 2",
+    "studyYear": 4,
+    "subjectId": "hci",
+    "subjectCode": "CS401",
+    "subjectTitle": "Human-Computer Interaction",
+    "courseId": "hci",
+    "weekNumber": 2,
+    "contentType": "Quiz",
+    "durationMinutes": 10,
+    "questions": [
+      {
+        "questionText": "Select 3",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ],
+    "_id": "b5d8ab435ff44d09a65b95a6",
+    "createdAt": "2026-04-04T16:53:42.852Z"
+  },
+  {
+    "title": "lec 2",
+    "studyYear": 4,
+    "subjectId": "hci",
+    "subjectCode": "CS401",
+    "subjectTitle": "Human-Computer Interaction",
+    "courseId": "hci",
+    "weekNumber": 2,
+    "contentType": "Lecture",
+    "fileName": "318197   AucSheet   B34A-0604139 (1).pdf",
+    "fileUrl": "/uploads/1775321751431-ab5afeb9-318197---AucSheet---B34A-0604139--1-.pdf",
+    "mimeType": "application/pdf",
+    "questions": [],
+    "_id": "6f0554175a734c70b000e86e",
+    "createdAt": "2026-04-04T16:55:51.433Z"
+  }
+]

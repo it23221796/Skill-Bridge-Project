@@ -1,0 +1,32 @@
+[
+  {
+    "weekNumber": 1,
+    "subjectId": "cs-hci",
+    "totalQuestions": 1,
+    "quizId": "a12cc3ece34c42849587b6b5",
+    "score": 1,
+    "userId": "student-demo",
+    "_id": "cf5e7efc5535413e977e031c",
+    "completedAt": "2026-04-04T16:39:37.769Z"
+  },
+  {
+    "userId": "Guest_Student",
+    "quizId": "1dfecaf317cc4f6fbc5b52d9",
+    "quizTitle": "Quiz 1",
+    "score": 1,
+    "totalQuestions": 1,
+    "percentage": 100,
+    "_id": "9026e1c7f9d5404fb04babe4",
+    "completedAt": "2026-04-04T16:53:54.644Z"
+  },
+  {
+    "userId": "Guest_Student",
+    "quizId": "b5d8ab435ff44d09a65b95a6",
+    "quizTitle": "Quiz 2",
+    "score": 1,
+    "totalQuestions": 1,
+    "percentage": 100,
+    "_id": "7091a91a479c45e08ec44fde",
+    "completedAt": "2026-04-04T16:56:17.746Z"
+  }
+]
